@@ -143,7 +143,7 @@ CAR_INFO: Dict[str, Union[ToyotaCarInfo, List[ToyotaCarInfo]]] = {
     ToyotaCarInfo("Toyota Corolla Hybrid 2020-22"),
     ToyotaCarInfo("Toyota Corolla Hybrid (Non-US only) 2020", min_enable_speed=7.5),
     ToyotaCarInfo("Toyota Corolla Cross Hybrid (Non-US only) 2020", min_enable_speed=7.5),
-    ToyotaCarInfo("Lexus UX Hybrid 2019-21"),
+    ToyotaCarInfo("Lexus UX Hybrid 2019-21, 2024"),
   ],
   CAR.HIGHLANDER: [
     ToyotaCarInfo("Toyota Highlander 2017-19", video_link="https://www.youtube.com/watch?v=0wS0wXSLzoo"),
@@ -165,23 +165,23 @@ CAR_INFO: Dict[str, Union[ToyotaCarInfo, List[ToyotaCarInfo]]] = {
   ],
   CAR.RAV4: [
     ToyotaCarInfo("Toyota RAV4 2016", "Toyota Safety Sense P"),
-    ToyotaCarInfo("Toyota RAV4 2017-18")
+    ToyotaCarInfo("Toyota RAV4 2017")
   ],
   CAR.RAV4H: [
     ToyotaCarInfo("Toyota RAV4 Hybrid 2016", "Toyota Safety Sense P", video_link="https://youtu.be/LhT5VzJVfNI?t=26"),
-    ToyotaCarInfo("Toyota RAV4 Hybrid 2017-18", video_link="https://youtu.be/LhT5VzJVfNI?t=26")
+    ToyotaCarInfo("Toyota RAV4 Hybrid 2017", video_link="https://youtu.be/LhT5VzJVfNI?t=26")
   ],
   CAR.RAV4_TSS2: [
     ToyotaCarInfo("Toyota RAV4 2019-21", video_link="https://www.youtube.com/watch?v=wJxjDd42gGA"),
-    ToyotaCarInfo("Toyota RAV4 Hybrid 2019-21"),
+    ToyotaCarInfo("Toyota RAV4 Hybrid 2019"),
   ],
   CAR.RAV4_TSS2_2022: [
     ToyotaCarInfo("Toyota RAV4 2022"),
     ToyotaCarInfo("Toyota RAV4 Hybrid 2022", video_link="https://youtu.be/U0nH9cnrFB0"),
   ],
   CAR.RAV4_TSS2_2023: [
-    ToyotaCarInfo("Toyota RAV4 2023-24"),
-    ToyotaCarInfo("Toyota RAV4 Hybrid 2023-24"),
+    ToyotaCarInfo("Toyota RAV4 2023"),
+    ToyotaCarInfo("Toyota RAV4 Hybrid 2023"),
   ],
   CAR.MIRAI: ToyotaCarInfo("Toyota Mirai 2021"),
   CAR.SIENNA: ToyotaCarInfo("Toyota Sienna 2018-20", video_link="https://www.youtube.com/watch?v=q1UPOo4Sh68", min_enable_speed=MIN_ACC_SPEED),
@@ -217,7 +217,7 @@ CAR_INFO: Dict[str, Union[ToyotaCarInfo, List[ToyotaCarInfo]]] = {
     ToyotaCarInfo("Lexus RX Hybrid 2017-19"),
   ],
   CAR.LEXUS_RX_TSS2: [
-    ToyotaCarInfo("Lexus RX 2020-22"),
+    ToyotaCarInfo("Lexus RX 2017, 2020-22"),
     ToyotaCarInfo("Lexus RX Hybrid 2020-22"),
   ],
 }
