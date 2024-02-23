@@ -119,12 +119,12 @@ CAR_INFO: Dict[str, Union[ToyotaCarInfo, List[ToyotaCarInfo]]] = {
     ToyotaCarInfo("Toyota Avalon Hybrid 2022"),
   ],
   CAR.CAMRY: [
-    ToyotaCarInfo("Toyota Camry 2018", video_link="https://www.youtube.com/watch?v=fkcjviZY9CM", footnotes=[Footnote.CAMRY]),
-    ToyotaCarInfo("Toyota Camry Hybrid 2018", video_link="https://www.youtube.com/watch?v=Q2DYY0AWKgk"),
+    ToyotaCarInfo("Toyota Camry 2018-20", video_link="https://www.youtube.com/watch?v=fkcjviZY9CM", footnotes=[Footnote.CAMRY]),
+    ToyotaCarInfo("Toyota Camry Hybrid 2018-20", video_link="https://www.youtube.com/watch?v=Q2DYY0AWKgk"),
   ],
   CAR.CAMRY_TSS2: [
-    ToyotaCarInfo("Toyota Camry 2021", footnotes=[Footnote.CAMRY]),
-    ToyotaCarInfo("Toyota Camry Hybrid 2021"),
+    ToyotaCarInfo("Toyota Camry 2021-24", footnotes=[Footnote.CAMRY]),
+    ToyotaCarInfo("Toyota Camry Hybrid 2021-24"),
   ],
   CAR.CHR: [
     ToyotaCarInfo("Toyota C-HR 2017-20"),
@@ -136,32 +136,32 @@ CAR_INFO: Dict[str, Union[ToyotaCarInfo, List[ToyotaCarInfo]]] = {
   ],
   CAR.COROLLA: ToyotaCarInfo("Toyota Corolla 2017-19"),
   CAR.COROLLA_TSS2: [
-    ToyotaCarInfo("Toyota Corolla 2020", video_link="https://www.youtube.com/watch?v=_66pXk0CBYA"),
+    ToyotaCarInfo("Toyota Corolla 2020-22", video_link="https://www.youtube.com/watch?v=_66pXk0CBYA"),
     ToyotaCarInfo("Toyota Corolla Cross (Non-US only) 2020", min_enable_speed=7.5),
-    ToyotaCarInfo("Toyota Corolla Hatchback 2019", video_link="https://www.youtube.com/watch?v=_66pXk0CBYA"),
+    ToyotaCarInfo("Toyota Corolla Hatchback 2019-22", video_link="https://www.youtube.com/watch?v=_66pXk0CBYA"),
     # Hybrid platforms
-    ToyotaCarInfo("Toyota Corolla Hybrid 2020"),
+    ToyotaCarInfo("Toyota Corolla Hybrid 2020-22"),
     ToyotaCarInfo("Toyota Corolla Hybrid (Non-US only) 2020", min_enable_speed=7.5),
     ToyotaCarInfo("Toyota Corolla Cross Hybrid (Non-US only) 2020", min_enable_speed=7.5),
-    ToyotaCarInfo("Lexus UX Hybrid 2019"),
+    ToyotaCarInfo("Lexus UX Hybrid 2019-21"),
   ],
   CAR.HIGHLANDER: [
-    ToyotaCarInfo("Toyota Highlander 2017", video_link="https://www.youtube.com/watch?v=0wS0wXSLzoo"),
+    ToyotaCarInfo("Toyota Highlander 2017-19", video_link="https://www.youtube.com/watch?v=0wS0wXSLzoo"),
     ToyotaCarInfo("Toyota Highlander Hybrid 2017"),
   ],
   CAR.HIGHLANDER_TSS2: [
-    ToyotaCarInfo("Toyota Highlander 2020"),
-    ToyotaCarInfo("Toyota Highlander Hybrid 2020"),
+    ToyotaCarInfo("Toyota Highlander 2020-23"),
+    ToyotaCarInfo("Toyota Highlander Hybrid 2020-23"),
   ],
   CAR.PRIUS: [
     ToyotaCarInfo("Toyota Prius 2016", "Toyota Safety Sense P", video_link="https://www.youtube.com/watch?v=8zopPJI8XQ0"),
-    ToyotaCarInfo("Toyota Prius 2017", video_link="https://www.youtube.com/watch?v=8zopPJI8XQ0"),
-    ToyotaCarInfo("Toyota Prius Prime 2017", video_link="https://www.youtube.com/watch?v=8zopPJI8XQ0"),
+    ToyotaCarInfo("Toyota Prius 2017-20", video_link="https://www.youtube.com/watch?v=8zopPJI8XQ0"),
+    ToyotaCarInfo("Toyota Prius Prime 2017-20", video_link="https://www.youtube.com/watch?v=8zopPJI8XQ0"),
   ],
   CAR.PRIUS_V: ToyotaCarInfo("Toyota Prius v 2017", "Toyota Safety Sense P", min_enable_speed=MIN_ACC_SPEED),
   CAR.PRIUS_TSS2: [
-    ToyotaCarInfo("Toyota Prius 2021", video_link="https://www.youtube.com/watch?v=J58TvCpUd4U"),
-    ToyotaCarInfo("Toyota Prius Prime 2021", video_link="https://www.youtube.com/watch?v=J58TvCpUd4U"),
+    ToyotaCarInfo("Toyota Prius 2021-22", video_link="https://www.youtube.com/watch?v=J58TvCpUd4U"),
+    ToyotaCarInfo("Toyota Prius Prime 2021-22", video_link="https://www.youtube.com/watch?v=J58TvCpUd4U"),
   ],
   CAR.RAV4: [
     ToyotaCarInfo("Toyota RAV4 2016", "Toyota Safety Sense P"),
